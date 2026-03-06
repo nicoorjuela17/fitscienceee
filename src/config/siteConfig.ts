@@ -45,7 +45,7 @@ export const siteConfig = {
       id: "nutrifitscience",
       name: "Nutrifitscience",
       duration: "Mensual",
-      price: "Desde $_____ COP",
+      price: "Desde $60.000 COP",
       description: "Plan nutricional basado en ciencia.",
       includes: [
         "Evaluación nutricional inicial",
@@ -60,7 +60,7 @@ export const siteConfig = {
       id: "trainfitscience",
       name: "Trainfitscience",
       duration: "Mensual",
-      price: "Desde $_____ COP",
+      price: "Desde $110.000 COP",
       description: "Plan de entrenamiento estructurado.",
       includes: [
         "Evaluación física inicial",
@@ -75,7 +75,7 @@ export const siteConfig = {
       id: "planFS1",
       name: "Plan FS1",
       duration: "1 mes",
-      price: "Desde $_____ COP",
+      price: "Desde $40.000 COP",
       description: "Nutrición + entrenamiento, enfoque integral.",
       includes: [
         "Plan nutricional personalizado",
@@ -91,7 +91,7 @@ export const siteConfig = {
       id: "planFS2",
       name: "Plan FS2",
       duration: "2 meses",
-      price: "Desde $_____ COP",
+      price: "Desde $30.000 COP",
       description: "Nutrición + entrenamiento, progreso sostenido.",
       includes: [
         "Todo lo del Plan FS1",
