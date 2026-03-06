@@ -60,7 +60,7 @@ export const siteConfig = {
       id: "trainfitscience",
       name: "Trainfitscience",
       duration: "Mensual",
-      price: "Desde $_____ COP",
+      price: "Desde $110.000 COP",
       description: "Plan de entrenamiento estructurado.",
       includes: [
         "Evaluación física inicial",
