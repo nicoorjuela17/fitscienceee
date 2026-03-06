@@ -45,7 +45,7 @@ export const siteConfig = {
       id: "nutrifitscience",
       name: "Nutrifitscience",
       duration: "Mensual",
-      price: "Desde $_____ COP",
+      price: "Desde $60.000 COP",
       description: "Plan nutricional basado en ciencia.",
       includes: [
         "Evaluación nutricional inicial",
