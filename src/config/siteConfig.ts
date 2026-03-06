@@ -91,7 +91,7 @@ export const siteConfig = {
       id: "planFS2",
       name: "Plan FS2",
       duration: "2 meses",
-      price: "Desde $_____ COP",
+      price: "Desde $30.000 COP",
       description: "Nutrición + entrenamiento, progreso sostenido.",
       includes: [
         "Todo lo del Plan FS1",
