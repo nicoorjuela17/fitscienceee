@@ -75,7 +75,7 @@ export const siteConfig = {
       id: "planFS1",
       name: "Plan FS1",
       duration: "1 mes",
-      price: "Desde $_____ COP",
+      price: "Desde $40.000 COP",
       description: "Nutrición + entrenamiento, enfoque integral.",
       includes: [
         "Plan nutricional personalizado",
