@@ -1,6 +1,7 @@
-import { Link } from "react-router-dom";
-import { Instagram, Youtube, Mail, Phone, MapPin } from "lucide-react";
+﻿import { Link } from "react-router-dom";
+import { Instagram, Mail, MapPin, Phone, Youtube } from "lucide-react";
 import { siteConfig } from "@/config/siteConfig";
+import { useLocalization } from "@/context/LocalizationContext";
 
 const TikTokIcon = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
@@ -8,16 +9,49 @@ const TikTokIcon = () => (
   </svg>
 );
 
+const copy = {
+  es: {
+    navTitle: "Navegacion",
+    home: "Inicio",
+    services: "Servicios",
+    about: "Nosotros",
+    faq: "FAQ",
+    contact: "Contacto",
+    contactTitle: "Contacto",
+    legalTitle: "Legal",
+    privacy: "Politica de Privacidad",
+    terms: "Terminos y Condiciones",
+    footerText: "FITSCIENCE. Todos los derechos reservados.",
+    developedBy: "Desarrollado por",
+  },
+  en: {
+    navTitle: "Navigation",
+    home: "Home",
+    services: "Services",
+    about: "About",
+    faq: "FAQ",
+    contact: "Contact",
+    contactTitle: "Contact",
+    legalTitle: "Legal",
+    privacy: "Privacy Policy",
+    terms: "Terms and Conditions",
+    footerText: "FITSCIENCE. All rights reserved.",
+    developedBy: "Developed by",
+  },
+} as const;
+
 const Footer = () => {
+  const { language } = useLocalization();
+  const labels = copy[language];
+
   return (
     <footer className="bg-card border-t border-border">
       <div className="container mx-auto px-4 py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-          {/* Brand */}
           <div>
             <h3 className="font-heading text-2xl text-gradient mb-4">{siteConfig.brand.name}</h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              {siteConfig.brand.tagline}
+              {language === "es" ? siteConfig.brand.tagline : siteConfig.brand.taglineEn}
             </p>
             <div className="flex gap-4 mt-6">
               <a href={siteConfig.social.instagram} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="Instagram">
@@ -32,16 +66,15 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Links */}
           <div>
-            <h4 className="font-heading text-lg text-foreground mb-4">Navegación</h4>
+            <h4 className="font-heading text-lg text-foreground mb-4">{labels.navTitle}</h4>
             <ul className="space-y-2">
               {[
-                { label: "Inicio", path: "/" },
-                { label: "Servicios", path: "/servicios" },
-                { label: "Nosotros", path: "/nosotros" },
-                { label: "FAQ", path: "/faq" },
-                { label: "Contacto", path: "/contacto" },
+                { label: labels.home, path: "/" },
+                { label: labels.services, path: "/servicios" },
+                { label: labels.about, path: "/nosotros" },
+                { label: labels.faq, path: "/faq" },
+                { label: labels.contact, path: "/contacto" },
               ].map((l) => (
                 <li key={l.path}>
                   <Link to={l.path} className="text-sm text-muted-foreground hover:text-primary transition-colors">
@@ -52,9 +85,8 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact */}
           <div>
-            <h4 className="font-heading text-lg text-foreground mb-4">Contacto</h4>
+            <h4 className="font-heading text-lg text-foreground mb-4">{labels.contactTitle}</h4>
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Mail size={16} className="text-primary flex-shrink-0" />
@@ -70,23 +102,22 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <MapPin size={16} className="text-primary flex-shrink-0" />
-                {siteConfig.brand.location}
+                {language === "es" ? siteConfig.brand.location : siteConfig.brand.locationEn}
               </li>
             </ul>
           </div>
 
-          {/* Legal */}
           <div>
-            <h4 className="font-heading text-lg text-foreground mb-4">Legal</h4>
+            <h4 className="font-heading text-lg text-foreground mb-4">{labels.legalTitle}</h4>
             <ul className="space-y-2">
               <li>
                 <Link to="/privacidad" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Política de Privacidad
+                  {labels.privacy}
                 </Link>
               </li>
               <li>
                 <Link to="/terminos" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Términos y Condiciones
+                  {labels.terms}
                 </Link>
               </li>
             </ul>
@@ -95,8 +126,10 @@ const Footer = () => {
 
         <div className="border-t border-border mt-10 pt-6 text-center">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} {siteConfig.brand.name}. Todos los derechos reservados.
-            Los resultados pueden variar según adherencia, contexto individual y seguimiento profesional.
+            &copy; {labels.footerText}
+          </p>
+          <p className="text-xs text-muted-foreground/80 mt-2">
+            {labels.developedBy} IALT&reg;
           </p>
         </div>
       </div>
@@ -105,3 +138,4 @@ const Footer = () => {
 };
 
 export default Footer;
+
