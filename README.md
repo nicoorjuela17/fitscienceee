@@ -1,73 +1,32 @@
-# Welcome to your Lovable project
+# FITSCIENCE website
 
-## Project info
+A bilingual (Spanish/English) website for FITSCIENCE, a science-based training and nutrition business in Bogotá.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Live site: https://fitscienceee.vercel.app
 
-## How can I edit this code?
+## What it does
 
-There are several ways of editing your application.
+- Presents the training and nutrition plans, the team and the FAQ
+- Links visitors to WhatsApp to book an appointment
+- Keeps the business details, plans and prices in one file, `src/config/siteConfig.ts`, so they can change without touching the design
 
-**Use Lovable**
+## How it was built
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+**AI wrote all of the code. I directed it.**
 
-Changes made via Lovable will be committed automatically to this repo.
+I used Lovable to generate the site. My part was the design decisions, the content, and telling the AI what to build and what to change. I did not write the code by hand.
 
-**Use your preferred IDE**
+I believe this is what AI is for: taking over repetitive, manual work. The human's job becomes setting the direction, using the concepts they know to lead and to decide.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Built with
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Vercel (hosting)
 
-Follow these steps:
+## Run it locally
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+1. Run `npm install`
+2. Run `npm run dev`
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Known limits
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- The contact form is a prototype: it shows a confirmation but does not send the message yet
